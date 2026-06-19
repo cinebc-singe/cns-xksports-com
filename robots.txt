@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cinebc-singe.github.io/cns-xksports-com/sitemap.xml
